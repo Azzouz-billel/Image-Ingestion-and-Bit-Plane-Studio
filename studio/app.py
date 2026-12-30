@@ -6,8 +6,14 @@ and seam operations through an interactive interface.
 
 from __future__ import annotations
 
+import sys
 import tempfile
 from pathlib import Path
+
+# Streamlit launches this nested file without the repository root on sys.path.
+project_root = Path(__file__).resolve().parent.parent
+if str(project_root) not in sys.path:
+    sys.path.insert(0, str(project_root))
 
 import cv2
 import matplotlib.pyplot as plt
@@ -63,7 +69,7 @@ uploaded = st.sidebar.file_uploader(
     "Upload an image",
     type=["png", "jpg", "jpeg", "tif", "tiff", "dcm"],
 )
-default_path = "data/images/natural/natural_01_camera.png"
+default_path = str(project_root / "data/images/natural/natural_01_camera.png")
 path_value = st.sidebar.text_input("Image path", default_path)
 load_path = resolve_uploaded_file(uploaded) or path_value
 
