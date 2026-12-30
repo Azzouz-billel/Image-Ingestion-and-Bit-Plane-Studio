@@ -3,6 +3,8 @@
 The dataset contains 20 files in each of the six required categories. Original files are retained under `data/images/`.
 Three manuscript images have adjacent `_gt.png` rough binary ink masks.
 
+Third-party dataset files and result figures derived from them are excluded from the public Git history until their redistribution terms are confirmed. The collector can recreate these local files; review each source's terms before publishing them.
+
 | File name | Type | Source | Licence | Bit depth | Size | Why it is in the dataset |
 |---|---|---|---|---|---|---|
 | dicom_01_CT_small.dcm | dicom | pydicom bundled test data | pydicom test data; educational use only, not clinical use | 16 | 128x128 pixels | DICOM ingestion and windowing experiments |
