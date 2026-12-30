@@ -1,0 +1,13 @@
+image_name,source,height,orig_width,n_seams,percent_removed,energy,elapsed_sec,ms_per_seam,mean_hough_line_len,hough_line_count,line_straightness_pct,laplacian_roughness,roughness_ratio,carved_mean_energy
+straight_lines,synthetic_straight_lines,200,280,56,20,backward,0.121,2.16,76.14,41,109.41,93.24,1.1253,124.09
+straight_lines,synthetic_straight_lines,200,280,56,20,forward,0.2098,3.746,66.97,40,96.22,90.82,1.0961,120.12
+straight_lines,synthetic_straight_lines,200,280,98,35,backward,0.1951,1.99,71.25,37,102.38,102.82,1.2409,142.97
+straight_lines,synthetic_straight_lines,200,280,98,35,forward,0.2909,2.968,72.07,33,103.56,98.28,1.1862,137.28
+natural,skimage_camera (fallback),300,300,60,20,backward,0.2368,3.947,26.16,156,93.58,32.31,1.1309,77.43
+natural,skimage_camera (fallback),300,300,60,20,forward,0.301,5.017,27.76,145,99.31,31.76,1.1117,76.71
+natural,skimage_camera (fallback),300,300,105,35,backward,0.3846,3.663,29.86,123,106.84,35.21,1.2325,88.5
+natural,skimage_camera (fallback),300,300,105,35,forward,0.5186,4.939,29.63,111,106.02,34.09,1.1935,85.96
+manuscript,skimage_page (fallback),149,300,60,20,backward,0.0954,1.591,31.72,165,117.16,66.84,1.0941,133.58
+manuscript,skimage_page (fallback),149,300,60,20,forward,0.1489,2.482,29.09,178,107.45,64.9,1.0623,131.68
+manuscript,skimage_page (fallback),149,300,105,35,backward,0.158,1.505,31.82,147,117.54,70.23,1.1494,143.57
+manuscript,skimage_page (fallback),149,300,105,35,forward,0.2417,2.302,36.35,132,134.26,66.3,1.0852,140.05

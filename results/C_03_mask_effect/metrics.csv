@@ -1,0 +1,9 @@
+image_type,source,height,orig_width,n_seams,percent_removed,mode,mask_coverage_pct,orig_text_pixels,surviving_text_pixels,text_pixels_cut,text_survival_pct,elapsed_sec
+manuscript,skimage_page (fallback),159,320,64,20,no_mask,25.76,13106,12111,995,92.41,0.2263
+manuscript,skimage_page (fallback),159,320,64,20,with_mask,25.76,13106,12637,469,96.42,0.1893
+manuscript,skimage_page (fallback),159,320,112,35,no_mask,25.76,13106,10625,2481,81.07,0.2897
+manuscript,skimage_page (fallback),159,320,112,35,with_mask,25.76,13106,11404,1702,87.01,0.2995
+text,skimage_text (fallback),123,320,64,20,no_mask,19.84,7810,7005,805,89.69,0.154
+text,skimage_text (fallback),123,320,64,20,with_mask,19.84,7810,7509,301,96.15,0.1447
+text,skimage_text (fallback),123,320,112,35,no_mask,19.84,7810,6278,1532,80.38,0.2217
+text,skimage_text (fallback),123,320,112,35,with_mask,19.84,7810,7117,693,91.13,0.2384

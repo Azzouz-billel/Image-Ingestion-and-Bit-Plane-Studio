@@ -1,0 +1,7 @@
+failure_case,variant,orig_width,carved_width,n_seams,percent_removed,primary_metric,metric_value,ssim_vs_uniform,elapsed_sec
+1_bent_lines,failure_backward_35pct,260,169,91,35,line_straightness_pct,105.71,0.4879,0.2081
+1_bent_lines,fix_forward_35pct,260,169,91,35,line_straightness_pct,92.26,0.6239,0.2843
+2_distorted_face,failure_unmasked_35pct,240,156,84,35,face_pixels_preserved_pct,90.43,0.3625,0.3387
+2_distorted_face,fix_face_mask_35pct,240,156,84,35,face_pixels_preserved_pct,100.0,0.3681,0.3495
+3_cut_dense_text,failure_carve_40pct,260,156,104,40,text_pixels_preserved_pct,99.87,0.6083,0.2939
+3_cut_dense_text,fix_safe_10pct_plus_lanczos,260,156,26,40,text_pixels_preserved_pct,100.0,0.7045,0.0807

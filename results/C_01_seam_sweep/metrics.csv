@@ -1,0 +1,13 @@
+image_type,source,height,orig_width,carved_width,n_seams,percent_removed,elapsed_sec,ms_per_seam,orig_mean_energy,carved_mean_energy,energy_ratio,orig_entropy,carved_entropy,ink_retention_pct,ssim_vs_uniform
+natural,skimage_camera (fallback),320,320,288,32,10,0.1856,5.8,63.773,69.228,1.0855,7.1393,7.1904,78.37,0.4901
+natural,skimage_camera (fallback),320,320,256,64,20,0.3554,5.553,63.773,75.713,1.1872,7.1393,7.2,57.33,0.408
+natural,skimage_camera (fallback),320,320,224,96,30,0.5197,5.414,63.773,81.565,1.279,7.1393,7.2122,49.39,0.423
+natural,skimage_camera (fallback),320,320,160,160,50,0.7934,4.959,63.773,97.575,1.53,7.1393,7.307,42.14,0.3624
+text,skimage_text (fallback),123,320,288,32,10,0.0684,2.138,71.603,74.789,1.0445,6.0747,6.112,94.85,0.5494
+text,skimage_text (fallback),123,320,256,64,20,0.1359,2.123,71.603,78.697,1.0991,6.0747,6.1525,84.64,0.4365
+text,skimage_text (fallback),123,320,224,96,30,0.1822,1.897,71.603,82.716,1.1552,6.0747,6.1898,74.19,0.369
+text,skimage_text (fallback),123,320,160,160,50,0.2532,1.582,71.603,93.614,1.3074,6.0747,6.281,55.64,0.2883
+manuscript,skimage_page (fallback),159,320,288,32,10,0.0885,2.765,117.61,126.656,1.0769,7.3569,7.4216,91.32,0.5953
+manuscript,skimage_page (fallback),159,320,256,64,20,0.1742,2.722,117.61,131.905,1.1216,7.3569,7.4336,81.63,0.5884
+manuscript,skimage_page (fallback),159,320,224,96,30,0.2581,2.689,117.61,137.296,1.1674,7.3569,7.4595,70.55,0.5646
+manuscript,skimage_page (fallback),159,320,160,160,50,0.3458,2.161,117.61,150.701,1.2814,7.3569,7.4765,49.1,0.4932
